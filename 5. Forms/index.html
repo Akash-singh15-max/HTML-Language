@@ -1,0 +1,76 @@
+<!-- Forms -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first Page</title>
+</head>
+<body>
+    <h3>Registration Form</h3>
+    <form action="/action.php">
+        <!-- Action in form -->
+        <input type = "text" placeholder="Username">
+        <br><br>
+        <input type = "password" placeholder="password">
+        
+        <h5>Select your class</h5>
+        <input type="radio" value="Class XI" name="Class">Class XI
+        <br><br>
+        <input type="radio" value="Class XII" name = "Class">Class XII
+        <br><br>
+
+        <!-- Label -->
+        <label for="101">
+            <input type="radio" value="Class XI" name="Class" id="101">Class XI
+            <br><br>
+        </label>
+        <label for="102">
+            <input type="radio" value="Class XII" name="Class" id="102">Class XII
+            
+        </label>
+        
+        <!-- For multiple choices, we used checkbox -->
+        <h5>Select Fav Subjects</h5>
+        <label for="mtah">
+            <input type="checkbox" value="math" name="subject" id="101">Maths
+            <br>
+        </label>
+        <label for="physics">
+            <input type="checkbox" value="physics" name="subject" id="101">Physics
+            <br>
+        </label>
+        <label for="chemistry">
+            <input type="checkbox" value="chemistry" name="subject" id="101">Chemistry
+            <br>
+        </label>
+        <label for="english">
+            <input type="checkbox" value="english" name="subject" id="101">English
+            <br>
+        </label>
+        <label for="hindi">
+            <input type="checkbox" value="hindi" name="subject" id="101">Hindi
+            <br>
+        </label>
+        <br>
+
+        <!-- Select, When dropdown is used -->
+        Select your city : 
+        <select name="city">
+            <option value="Delhi">Delhi</option>
+            <option value="Bangalore">Bangalore</option>
+            <option value="Pune">Pune</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Patna">Patna</option>
+        </select>
+        <br><br>
+
+        <!-- Textarea, if we have to write something! -->
+        <textarea name="Feedback" id="101" placeholder="Please give your valueable feedback here" rows="5">Feedback</textarea>
+        <br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+</body>
+</html>
